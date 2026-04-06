@@ -1,9 +1,5 @@
 ---
-title: A Great Example
-keywords: great example, spoiler free guide
-author: Juho Rutila
-praise: https://www.buymeacoffee.com/jrutila
+title: Tormented Souls
 ---
 
-A Great Example is the latest and coolest point'n'click game to make example guides of.
-This text is shown to the readers when they got to the Great Example NGH page.
+Welcome to free hints for Tormented Souls! Select the part of the game and you can ask hints from the AI.
